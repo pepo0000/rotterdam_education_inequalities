@@ -13,11 +13,11 @@ Step 2: Create new QGIS project
 
 Step 3: Load the initial buurten geometry and statistics from cbs
 
-1\. Run load\_initial\_data.py in QGIS
+1. Run load_initial_data.py in QGIS
 
-2\. Run explore\_kerncijfers.py in a computer terminal (not inside QGIS)
+2. Run explore_kerncijfers.py in a computer terminal (not inside QGIS)
 
-3\. Run merge\_kaart\_kerncijfers.py in QGIS
+3. Run merge_kaart_kerncijfers.py in QGIS
 
 
 Step 4: Load school locations from DUO data
